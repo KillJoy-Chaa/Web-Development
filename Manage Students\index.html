@@ -1,0 +1,48 @@
+<!--exercice1-->
+<!DOCTYPE>
+<html lan="en">
+	<head>
+		<meta charset="UTF-8">
+		<link rel="stylesheet" href="style.css">
+		<title>Gestion des Etudiants</title>
+	</head>
+	<body class="center">
+		<h1>Gestion des Etudiants</h1>
+		<div class="main center">
+			<section >
+				<form  action="" method="post" class="center gap" id="form">
+					<div class="sub_div center">
+						<label for="nom">Nom</label>
+						<input type="text" id="nom" class="nom">
+					</div>
+					<div class="sub_div center">
+						<label for="prenom">Prenom</label>
+						<input type="text" id="prenom" class="prenom">
+					</div>
+					<div class="sub_div center">
+						<label for="email" >Email</label>
+						<input type="text" id="email" class="email">
+					</div>
+					<p id="message"></p>
+					<button type="submit">soumettre le formulaire</button>
+				</form>
+			</section>
+			<section class="center" >
+			<h1>liste des étudiants ajoutés</h1>
+				<table >
+					<thead>
+						<tr>
+							<th>Nom</th>
+							<th>Prenom</th>
+							<th >Email</th>
+						</tr>
+					</thead>
+					<tbody id="tbody-content">
+					</tbody>
+				</table>
+			</section>
+		</div>
+		<script src="script.js"></script>
+	</body>
+	
+</html>
